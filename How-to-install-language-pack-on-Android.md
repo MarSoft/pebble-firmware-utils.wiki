@@ -1,0 +1,7 @@
+1. Download language pack to your phone, e.g. to SD card
+2. Navigate to that file using file manager (not all filemanagers allow passing file to Pebble, personally I use «[File Manager by Cheetah Mobile](https://play.google.com/store/apps/details?id=com.rhmsoft.fm&hl=ru)» but others may work as well, feel free to add them here).
+3. Click the file
+4. When asked how to open this file, select «Text file»
+5. When asked which program to use for this file, choose «Pebble Time» (or «Pebble» if you have classic Pebble).
+6. Watch installation progress.
+7. Done!
