@@ -12,6 +12,10 @@ For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 | | LaGrHb | [MEGA](https://mega.co.nz/#!4J1xAL6R!92zLshFAMK_3E8Bj8O7jxAmMBs8rQHwoi0IOPhIxV4Y) | [MEGA](https://mega.co.nz/#!YU80HKRZ!gwM8jBa3Vc8N0MlroMW3DR2VUV030l8eGHnDba7h_-4) |
 | | LaViTh | [MEGA](https://mega.co.nz/#!4dEXFbLL!YiR3mo_qBN69LwSwH5VfvrxQWPKuogiZelP7u80gqus) | [MEGA](https://mega.co.nz/#!VRshHRLY!2dCxFKXbN7Ye1LrR0kgPF7_7sR_9oJadiXh6FoM6pvE) |
 | | LaRuHb | [MEGA](https://mega.nz/#!4YMm3AZT!ukinpUF2HqoWRnLCCEpGKL7k2Rguw7ONDLv0Oq3ZFxU) | [MEGA](https://mega.nz/#!wU0FlSYJ!G2PUJbdoShqwkXTJXZxSyj1EjHSjSgT0DIcvxX9NkgM) |
+| 3.6 | LaCyr | [MEGA](https://mega.nz/#!tdV1ELBb!gpZ3g27l0hFv6iil9FrRg3hpwr7D1WFr7fIcZEt0Ld0) | [MEGA](https://mega.nz/#!RM8DkLCY!bBxh0miRGVtnoekxPnnET3tKjNRuBY4SLadHl980om8) |
+| | LaGrHb | [MEGA](https://mega.nz/#!UFtglYJb!Mj8BmMFNzT-XzfTVYnlPtFera6vYJW3y2woY4SfHC2I) | [MEGA](https://mega.nz/#!EEVHXD4B!DLqKk99sPE08WJ2uR_1ExrAbYKlADTIp5ymohuqLyR4) |
+| | LaViTh | [MEGA](https://mega.nz/#!cFNQxJDK!NUuykv3mnicqbMlCZZ5Yqvypi7rsn89JAVTov0-vUnA) | [MEGA](https://mega.nz/#!oAlTzLiL!Pdhg-eKRGd5UOvo7Re6a1wVYRMp71qRr0pLPAnQb9yw) |
+| | LaRuHb | [MEGA](https://mega.nz/#!BY1zDAIJ!CihdhQWNKoGQapryEQw7oKr824eEx7Q4yzKV7FzttfM) | [MEGA](https://mega.nz/#!MM1k1biC!VJPc6RTFdWtiyOTgC1o5p5OL_PHFSMDOVWB6oQTrgkk) |
 
 Older versions can be found in forum topics: [Multi-Language Support](https://forums.getpebble.com/discussion/165/multi-language-support/p11) or [Pebble in Russian](https://forums.getpebble.com/discussion/4738/pebble-in-russian-beta1/p85)
 
