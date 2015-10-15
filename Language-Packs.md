@@ -3,7 +3,7 @@ Also language pack may include interface translation, not only new characters.
 
 Langpacks are currently device-agnostic, so any langpack can be installed on any Pebble - be it `Pebble Original`, `Pebble Steel`, `Pebble Time`, `Pebble Time Steel` or (probably) even `Pebble Round`.
 
-[[How to install language pack on Android]]
+Manuals: [[How to install language pack on Android]], or
 [[How to install language pack on iOS]]
 
 ## Langpacks which only add certain alphabets
