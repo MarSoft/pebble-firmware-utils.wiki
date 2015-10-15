@@ -1,4 +1,4 @@
-The preferred way to add international support to your Pebble is with [[Language Packs]]. For now it is supported on both Android and iOS (with latest Pebble app versions).
+The **preferred way** to add international support to your Pebble is with [[Language Packs]]. For now it is supported on both Android and iOS (with latest Pebble app versions).
 
 If for some reason you want to install patched firmware instead then read ahead.
 
