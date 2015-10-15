@@ -2,6 +2,7 @@ If you have regular `Pebble` or `Pebble Steel`, just build and install appropria
 
 For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 
+
 {|
 |Orange
 |Apple
@@ -12,6 +13,7 @@ For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 |Butter
 |Ice cream 
 |}
+
 
 {|
 |Version
