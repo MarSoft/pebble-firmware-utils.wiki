@@ -1,6 +1,17 @@
+## Read this first
+
 The **preferred way** to add international support to your Pebble is with [[Language Packs]]. For now it is supported on both Android and iOS (with latest Pebble app versions).
 
 If for some reason you want to install patched firmware instead then read ahead.
+
+## How to install custom firmware?
+
+In theory, installing firmware is as simple as clicking file link from your phone and opening it with Pebble program (especially with direct GH links). But there are quirks.
+Sometimes, especially if you install the same version of firmware, it fails to install on Pebble Time (maybe on Steel also). Progress goes to 100%, but then Pebble doesn't reboot and remains on old FW version. The only way around I know about for now is to enter Recovery mode (hold Back+Up+Select for about 5 seconds until pebble reboots), and then start custom firmware installing *before* Pebble app tries to install stock firmware. This is tricky but works for me. On Android, in case Pebble app already started installing stock FW, I just force-close it, then wait until Pebble times out and reports failed FW update, and then open link to desired firmware.
+
+Thus I would recommend using [[language packs]] for localization, because they should only be installed once.
+
+## Download links
 
 If you have regular `Pebble` or `Pebble Steel`, just build and install appropriate firmware from [PebbleBits](http://pebblebits.com/)
 
