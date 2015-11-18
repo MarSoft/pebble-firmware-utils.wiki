@@ -3,6 +3,10 @@
 The **preferred way** to add international support to your Pebble is with [[Language Packs]]. For now it is supported on both Android and iOS (with latest Pebble app versions).
 
 If for some reason you want to install patched firmware instead then read ahead.
+Note that these custom firmwares *do not* contain interface translation, only custom fonts.
+
+## Which font set to choose?
+All existing builds include support for most Latin-based languages from [PebbleBits](http://pebblebits.com/fonts/). Additionally, LaCyr include all Cyrillic-based languages; LaGrHb includes Greek and Hebrew, LaViTh - Vietnamese and Thai; and LaRuHb mixes Latin languages with Hebrew and Russian (no other cyrillic ones though, i.e. no Ukrainian Є letter etc).
 
 ## How to install custom firmware?
 
@@ -17,8 +21,8 @@ If you have regular `Pebble` or `Pebble Steel`, just build and install appropria
 
 For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 
-| Version | Language Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` |
-| ------- | ------------ | ------------------------- | ------------------------------ | ------------------------- |
+| Version | Font Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` |
+| ------- | -------- | ------------------------- | ------------------------------ | ------------------------- |
 | 3.4     | LaCyr        | [MEGA](https://mega.co.nz/#!sE1xTCiD!I-YieIeBYmMIYDwjksAaOIX4bNKyL5x_wIZ6PywVEPo) | [MEGA](https://mega.co.nz/#!9ENjGTCL!8uMlGv9RCv5FfWVzxf6MdXFAJLFmFJJcIuYs1u9iK2U) | |
 | | LaGrHb | [MEGA](https://mega.co.nz/#!4J1xAL6R!92zLshFAMK_3E8Bj8O7jxAmMBs8rQHwoi0IOPhIxV4Y) | [MEGA](https://mega.co.nz/#!YU80HKRZ!gwM8jBa3Vc8N0MlroMW3DR2VUV030l8eGHnDba7h_-4) |
 | | LaViTh | [MEGA](https://mega.co.nz/#!4dEXFbLL!YiR3mo_qBN69LwSwH5VfvrxQWPKuogiZelP7u80gqus) | [MEGA](https://mega.co.nz/#!VRshHRLY!2dCxFKXbN7Ye1LrR0kgPF7_7sR_9oJadiXh6FoM6pvE) |
