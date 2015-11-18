@@ -24,5 +24,3 @@ For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 
 
 Older versions can be found in forum topics: [Multi-Language Support](https://forums.getpebble.com/discussion/165/multi-language-support/p11) or [Pebble in Russian](https://forums.getpebble.com/discussion/4738/pebble-in-russian-beta1/p85)
-
-If you have `Pebble Round`, I will add support for your device soon; stay tuned.
