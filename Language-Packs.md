@@ -27,7 +27,7 @@ Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375y
 * Norwegian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Norwegian-v1.pbl)
 * Portuguese: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Portuguese-v1.pbl)
 * Romanian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Romanian-v1.pbl)
-* Russian: [v1:MEGA](https://mega.co.nz/#!hU8zCS4D!Kb6dy_4lSt7Nsx3G9hbReZxZly1Z9kUAw9aWzDF3bJo) [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Russian-v1.pbl)
+* Russian: v1:[MEGA](https://mega.co.nz/#!hU8zCS4D!Kb6dy_4lSt7Nsx3G9hbReZxZly1Z9kUAw9aWzDF3bJo), [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Russian-v1.pbl)
 * Slovak: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Slovak-v1.pbl)
 * Slovenian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Slovenian-v1.pbl)
 * Spanish: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Spanish-v1.pbl)
