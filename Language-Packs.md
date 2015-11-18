@@ -6,7 +6,7 @@ Langpacks are currently device-agnostic, so any langpack can be installed on any
 Manuals: [[How to install language pack on Android]], or
 [[How to install language pack on iOS]].
 
-If for some reason you cannot install language pack, you can use custom firmware from [[Internationalization Manual]] page.
+If for some reason you cannot install language pack, you can try custom firmware build from [[Internationalization Manual]] page.
 
 ## Langpacks which only add certain alphabets
 
