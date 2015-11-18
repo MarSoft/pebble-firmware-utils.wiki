@@ -6,3 +6,5 @@
 1. Select the downloaded file
 1. Click the share button in the top right corner and select "Copy to Pebble Time"
 1. Follow along with the installation on your watch
+
+(Please anyone update this guide for new GitHub-hosted files...)
