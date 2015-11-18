@@ -40,3 +40,5 @@ Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375y
 ## Want to add or improve translation for your language?
 You can participate [Pebble Firmware Translation Project at POEditor](https://poeditor.com/projects/view?id=13860). Whenever you think your language translation is done, you can contact me (simeon@maryasin.name) and I will build language pack and publish it here. I'll automate this process later.
 If your translation is 100% but after installing it you see some untranslated strings in interface, it is normal. Please write down these strings in [[Untranslated Strings]] page, and I will add them to POEditor project.
+
+**Limitation**: for now I cannot add new characters to fonts, so list of supported languages is limited by characters available in [existing PebbleBits fonts](http://pebblebits.com/fonts/).
