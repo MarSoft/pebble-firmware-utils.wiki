@@ -15,6 +15,7 @@ Manuals: [[How to install language pack on Android]], or
 
 ## Langpacks with interface translation
 
+* Bulgarian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Bulgarian-v1.pbl)
 * Catalan: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Catalan-v1.pbl)
 * Czech: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Czech-v1.pbl)
 * Danish: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Danish-v1.pbl)
