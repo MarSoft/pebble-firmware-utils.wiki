@@ -6,9 +6,9 @@ If you have regular `Pebble` or `Pebble Steel`, just build and install appropria
 
 For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 
-| Version | Language Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` |
-| ------- | ------------ | ------------------------- | ------------------------------ |
-| 3.4     | LaCyr        | [MEGA](https://mega.co.nz/#!sE1xTCiD!I-YieIeBYmMIYDwjksAaOIX4bNKyL5x_wIZ6PywVEPo) | [MEGA](https://mega.co.nz/#!9ENjGTCL!8uMlGv9RCv5FfWVzxf6MdXFAJLFmFJJcIuYs1u9iK2U) |
+| Version | Language Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` |
+| ------- | ------------ | ------------------------- | ------------------------------ | ------------------------- |
+| 3.4     | LaCyr        | [MEGA](https://mega.co.nz/#!sE1xTCiD!I-YieIeBYmMIYDwjksAaOIX4bNKyL5x_wIZ6PywVEPo) | [MEGA](https://mega.co.nz/#!9ENjGTCL!8uMlGv9RCv5FfWVzxf6MdXFAJLFmFJJcIuYs1u9iK2U) | |
 | | LaGrHb | [MEGA](https://mega.co.nz/#!4J1xAL6R!92zLshFAMK_3E8Bj8O7jxAmMBs8rQHwoi0IOPhIxV4Y) | [MEGA](https://mega.co.nz/#!YU80HKRZ!gwM8jBa3Vc8N0MlroMW3DR2VUV030l8eGHnDba7h_-4) |
 | | LaViTh | [MEGA](https://mega.co.nz/#!4dEXFbLL!YiR3mo_qBN69LwSwH5VfvrxQWPKuogiZelP7u80gqus) | [MEGA](https://mega.co.nz/#!VRshHRLY!2dCxFKXbN7Ye1LrR0kgPF7_7sR_9oJadiXh6FoM6pvE) |
 | | LaRuHb | [MEGA](https://mega.nz/#!4YMm3AZT!ukinpUF2HqoWRnLCCEpGKL7k2Rguw7ONDLv0Oq3ZFxU) | [MEGA](https://mega.nz/#!wU0FlSYJ!G2PUJbdoShqwkXTJXZxSyj1EjHSjSgT0DIcvxX9NkgM) |
@@ -16,6 +16,12 @@ For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 | | LaGrHb | [MEGA](https://mega.nz/#!UFtglYJb!Mj8BmMFNzT-XzfTVYnlPtFera6vYJW3y2woY4SfHC2I) | [MEGA](https://mega.nz/#!EEVHXD4B!DLqKk99sPE08WJ2uR_1ExrAbYKlADTIp5ymohuqLyR4) |
 | | LaViTh | [MEGA](https://mega.nz/#!cFNQxJDK!NUuykv3mnicqbMlCZZ5Yqvypi7rsn89JAVTov0-vUnA) | [MEGA](https://mega.nz/#!oAlTzLiL!Pdhg-eKRGd5UOvo7Re6a1wVYRMp71qRr0pLPAnQb9yw) |
 | | LaRuHb | [MEGA](https://mega.nz/#!BY1zDAIJ!CihdhQWNKoGQapryEQw7oKr824eEx7Q4yzKV7FzttfM) | [MEGA](https://mega.nz/#!MM1k1biC!VJPc6RTFdWtiyOTgC1o5p5OL_PHFSMDOVWB6oQTrgkk) |
+| 3.6.1 / 3.6.3 | LaCyr | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaCyr-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaCyr-StringFix.pbz) | [GH/3.6.3 EVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding_evt-3.6.3-LaCyr-StringFix.pbz) [GH/3.6.3 DVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaCyr-StringFix.pbz)|
+| | LaGrHb | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaGrHb-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaGrHb-StringFix.pbz) | [GH/3.6.3 EVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding_evt-3.6.3-LaGrHb-StringFix.pbz) [GH/3.6.3 DVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaGrHb-StringFix.pbz) |
+| | LaViTh | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaViTh-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaViTh-StringFix.pbz) | [GH/3.6.3 EVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding_evt-3.6.3-LaViTh-StringFix.pbz) [GH/3.6.3 DVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaViTh-StringFix.pbz) |
+| | LaRuHb | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaRuHb-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaRuHb-StringFix.pbz) | [GH/3.6.3 EVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding_evt-3.6.3-LaRuHb-StringFix.pbz) [GH/3.6.3 DVT](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaRuHb-StringFix.pbz) |
+
+
 
 Older versions can be found in forum topics: [Multi-Language Support](https://forums.getpebble.com/discussion/165/multi-language-support/p11) or [Pebble in Russian](https://forums.getpebble.com/discussion/4738/pebble-in-russian-beta1/p85)
 
