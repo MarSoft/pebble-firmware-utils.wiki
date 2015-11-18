@@ -36,3 +36,7 @@ Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375y
 * Turkish: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Turkish-v1.pbl)
 * Ukrainian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Ukrainian-v1.pbl)
 * Vietnamese: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Vietnamese-v1.pbl)
+
+## Want to add or improve translation for your language?
+You can participate [Pebble Firmware Translation Project at POEditor](https://poeditor.com/projects/view?id=13860). Whenever you think your language translation is done, you can contact me (simeon@maryasin.name) and I will build language pack and publish it here. I'll automate this process later.
+If your translation is 100% but after installing it you see some untranslated strings in interface, it is normal. Please write down these strings in [[Untranslated Strings]] page, and I will add them to POEditor project.
