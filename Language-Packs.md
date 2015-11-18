@@ -8,10 +8,10 @@ Manuals: [[How to install language pack on Android]], or
 
 ## Langpacks which only add certain alphabets
 
-Latin-based + Cyrillic-based: [MEGA](https://mega.co.nz/#!Qd8RWDbb!PRscY6EucF8Rge69uqIvzLx4KvElOe3-m187Vi2rhtM)
-Latin-based + Greek + Hebrew: [MEGA](https://mega.co.nz/#!FRUWRZYB!GTx1SfNpwya6kLlLwpNvWTMdpC6I_W7ih82EuppGCCQ)
-Latin-based + Vietnamese + Thai: [MEGA](https://mega.co.nz/#!sAkV1L5Z!NIUs8ep8rFw1GfVG_Ji7ge4imkrPaUJB9novnyJkwmI)
-Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375yKlavtr3dD-6xs9mtI5eJlhfs7NXPR0Fg)
+Latin-based + Cyrillic-based: [MEGA](https://mega.co.nz/#!Qd8RWDbb!PRscY6EucF8Rge69uqIvzLx4KvElOe3-m187Vi2rhtM) [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/cyr.pbl)
+Latin-based + Greek + Hebrew: [MEGA](https://mega.co.nz/#!FRUWRZYB!GTx1SfNpwya6kLlLwpNvWTMdpC6I_W7ih82EuppGCCQ) [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/gr+hb.pbl)
+Latin-based + Vietnamese + Thai: [MEGA](https://mega.co.nz/#!sAkV1L5Z!NIUs8ep8rFw1GfVG_Ji7ge4imkrPaUJB9novnyJkwmI) [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/vi+th.pbl)
+Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375yKlavtr3dD-6xs9mtI5eJlhfs7NXPR0Fg) [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/ru+hb.pbl)
 
 ## Langpacks with interface translation
 
@@ -27,7 +27,7 @@ Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375y
 * Norwegian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Norwegian-v1.pbl)
 * Portuguese: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Portuguese-v1.pbl)
 * Romanian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Romanian-v1.pbl)
-* Russian: [v1:MEGA](https://mega.co.nz/#!hU8zCS4D!Kb6dy_4lSt7Nsx3G9hbReZxZly1Z9kUAw9aWzDF3bJo)
+* Russian: [v1:MEGA](https://mega.co.nz/#!hU8zCS4D!Kb6dy_4lSt7Nsx3G9hbReZxZly1Z9kUAw9aWzDF3bJo) [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Russian-v1.pbl)
 * Slovak: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Slovak-v1.pbl)
 * Slovenian: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Slovenian-v1.pbl)
 * Spanish: [v1:GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Spanish-v1.pbl)
