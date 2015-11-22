@@ -11,9 +11,9 @@ All existing builds include support for most Latin-based languages from [PebbleB
 ## How to install custom firmware?
 
 In theory, installing firmware is as simple as clicking file link from your phone and opening it with Pebble program (especially with direct GH links). But there are quirks.
-Sometimes, especially if you install the same version of firmware, it fails to install on Pebble Time (maybe on Steel also). Progress goes to 100%, but then Pebble doesn't reboot and remains on old FW version. The only way around I know about for now is to enter Recovery mode (hold Back+Up+Select for about 5 seconds until pebble reboots), and then start custom firmware installing *before* Pebble app tries to install stock firmware. This is tricky but works for me. On Android, in case Pebble app already started installing stock FW, I just force-close it, then wait until Pebble times out and reports failed FW update, and then open link to desired firmware.
+Pebble Time app (at least on Android) tends to cache firmware bundles internally. So if you install new firmware version from the file with the same name as previous one, you can end up using old firmware installed. To work this around, you can either rename firmware bundle or switch your watch to recovery mode, install stock firmware and then install desired custom firmware on top of it - seems that it clears cache. First way is probably more convenient.
 
-Thus I would recommend using [[language packs]] for localization, because they should only be installed once.
+Anyway, I would better recommend using [[language packs]] for localization, because they should only be installed once.
 
 ## Download links
 
