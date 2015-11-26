@@ -35,6 +35,7 @@ For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
 | | LaGrHb | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaGrHb-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaGrHb-StringFix.pbz) | [GH/3.6.3](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaGrHb-StringFix.pbz) |
 | | LaViTh | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaViTh-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaViTh-StringFix.pbz) | [GH/3.6.3](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaViTh-StringFix.pbz) |
 | | LaRuHb | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaRuHb-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaRuHb-StringFix.pbz) | [GH/3.6.3](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaRuHb-StringFix.pbz) |
+| 3.7 | Stock, with StringFix and Russian Ze letter fix | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-snowy_dvt-StringFix-RusZFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-snowy_s3-StringFix-RusZFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-spalding-StringFix-RusZFix.pbz) |
 
 
 
