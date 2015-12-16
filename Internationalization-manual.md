@@ -17,12 +17,16 @@ Anyway, I would better recommend using [[language packs]] for localization, beca
 
 ## Download links
 
-If you have regular `Pebble` or `Pebble Steel`, just build and install appropriate firmware from [PebbleBits](http://pebblebits.com/)
+If you have regular `Pebble` or `Pebble Steel` and want to stick with `v2.x` firmware, just build and install appropriate firmware from [PebbleBits](http://pebblebits.com/).
+Note that `v3.x` firmware for `aplite` platform (classic/steel) doesn't support Chinese language anymore.
 
-For `Pebble Time` and `Pebble Time Steel` you can install these firmwares:
+How to determine your desired platform:
+generally it should not cause any troubles. But for Pebble Classic there are two modifications: one is Kickstarter edition (`ev2_4`), these watch have `Hardware version` of `V2R2` and `Serial number` starting with digit or `A-F` letter. They also have no screws on the rear.
+Newer version is the one which was shipped after kickstarter campaign; these watches have `Hardware version` of `V3Rx` (x is 1,2,3 or maybe others), `Serial number` starting with `Q` and have four screws on the rear.
 
-| Version | Font Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` |
-| ------- | -------- | ------------------------- | ------------------------------ | ------------------------- |
+| Version | Font Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` | Pebble Classic KickStarter / `ev2_4` | Pebble Classic New / `v1_5` | Pebble Steel / `v2_0` |
+| ------- | -------- | ------------------------- | ------------------------------ | ------------------------- | -------------------- | ------------------- | ------------ |
+| 3.8 | WIP |
 | 3.7 | Stock, with StringFix and Russian Ze letter fix | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-snowy_dvt-StringFix-RusZFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-snowy_s3-StringFix-RusZFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-3.7-spalding-StringFix-RusZFix.pbz) |
 | 3.6.1 / 3.6.3 | LaCyr | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaCyr-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaCyr-StringFix.pbz) | [GH/3.6.3](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaCyr-StringFix.pbz)|
 | | LaGrHb | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_dvt-3.6.1-LaGrHb-StringFix.pbz) | [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-snowy_s3-3.6.1-LaGrHb-StringFix.pbz) | [GH/3.6.3](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/Pebble-spalding-3.6.3-LaGrHb-StringFix.pbz) |
