@@ -8,6 +8,12 @@ Manuals: [[How to install language pack on Android]], or
 
 If for some reason you cannot install language pack, you can try custom firmware build from [[Internationalization Manual]] page.
 
+## All-NEW: [Language Pack Generator](https://pebware.herokuapp.com/langs)
+This is an early alpha version, but it can already be used.
+It takes latest translations from [POEditor](https://poeditor.com/projects/view?id=13860) and combines them with font sets. I tried to test these fonts and hope they are not broken anymore.
+
+Later I plan to add translations history and other features.
+
 ## Langpacks which only add certain alphabets
 
 * Latin-based + Cyrillic-based: [MEGA](https://mega.co.nz/#!Qd8RWDbb!PRscY6EucF8Rge69uqIvzLx4KvElOe3-m187Vi2rhtM), [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/cyr.pbl)
