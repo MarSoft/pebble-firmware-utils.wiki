@@ -21,6 +21,7 @@ Later I plan to add translations history and other features.
 * Latin-based + Vietnamese + Thai: [MEGA](https://mega.co.nz/#!sAkV1L5Z!NIUs8ep8rFw1GfVG_Ji7ge4imkrPaUJB9novnyJkwmI), [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/vi+th.pbl)
 * Latin-based + Russian + Hebrew: [MEGA](https://mega.co.nz/#!BV0CyAKA!s2DuEWN375yKlavtr3dD-6xs9mtI5eJlhfs7NXPR0Fg), [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/ru+hb.pbl)
 * Special version of LaCyr with added Latin SCHWA letter for Azerbaijani language: [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/plain/azer.pbl)
+* Georgian language pack by *Giga Tsiklauri*: [GH](https://github.com/MarSoft/pebble-firmware-utils/raw/builds/langs/Georgian-v1.pbl)
 
 ## Langpacks with interface translation
 
