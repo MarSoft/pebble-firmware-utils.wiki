@@ -6,7 +6,7 @@ If for some reason you want to install patched firmware instead then read ahead.
 Note that these custom firmwares *do not* contain interface translation, only custom fonts.
 
 ## Which font set to choose?
-All existing builds include support for most Latin-based languages from [PebbleBits](http://pebblebits.com/fonts/). Additionally, LaCyr include all Cyrillic-based languages; LaGrHb includes Greek and Hebrew, LaViTh - Vietnamese and Thai; and LaRuHb mixes Latin languages with Hebrew and Russian (no other cyrillic ones though, i.e. no Ukrainian Є letter etc).
+All existing builds include support for most Latin-based languages. Additionally, LaCyr include all Cyrillic-based languages; LaGrHb includes Greek and Hebrew, LaViTh - Vietnamese and Thai; and LaRuHb mixes Latin languages with Hebrew and Russian (no other cyrillic ones though, i.e. no Ukrainian Є letter etc); LaHy include Armenian language.
 
 ## How to install custom firmware?
 
@@ -17,11 +17,11 @@ Anyway, I would better recommend using [[language packs]] for localization, beca
 
 ## Download links
 
-If you have regular `Pebble` or `Pebble Steel` and want to stick with `v2.x` firmware, just build and install appropriate firmware from [PebbleBits](http://pebblebits.com/).
+If you have regular `Pebble` or `Pebble Steel` and want to stick with `v2.x` firmware, just build and install appropriate firmware.
 Note that `v3.x` firmware for `aplite` platform (classic/steel) doesn't support Chinese language anymore.
 
 How to determine your desired platform:
-generally it should not cause any troubles. But for Pebble Classic there are two modifications: one is Kickstarter edition (`ev2_4`), these watch have `Hardware version` of `V2R2` and `Serial number` starting with digit or `A-F` letter. They also have no screws on the rear.
+generally it should not cause any troubles. But for Pebble Classic there are two modifications: one is KickStarter edition (`ev2_4`), these watch have `Hardware version` of `V2R2` and `Serial number` starting with digit or `A-F` letter. They also have no screws on the rear.
 Newer version is the one which was shipped after kickstarter campaign; these watches have `Hardware version` of `V3Rx` (x is 1,2,3 or maybe others), `Serial number` starting with `Q` and have four screws on the rear.
 
 | Version / Font Set | Pebble Time / `snowy_dvt` | Pebble Time Steel / `snowy_s3` | Pebble Round / `spalding` | Pebble Classic KickStarter / `ev2_4` | Pebble Classic New / `v1_5` | Pebble Steel / `v2_0` |
@@ -47,7 +47,3 @@ Newer version is the one which was shipped after kickstarter campaign; these wat
 | 3.4 LaGrHb | [MEGA](https://mega.co.nz/#!4J1xAL6R!92zLshFAMK_3E8Bj8O7jxAmMBs8rQHwoi0IOPhIxV4Y) | [MEGA](https://mega.co.nz/#!YU80HKRZ!gwM8jBa3Vc8N0MlroMW3DR2VUV030l8eGHnDba7h_-4) |
 | 3.4 LaViTh | [MEGA](https://mega.co.nz/#!4dEXFbLL!YiR3mo_qBN69LwSwH5VfvrxQWPKuogiZelP7u80gqus) | [MEGA](https://mega.co.nz/#!VRshHRLY!2dCxFKXbN7Ye1LrR0kgPF7_7sR_9oJadiXh6FoM6pvE) |
 | 3.4 LaRuHb | [MEGA](https://mega.nz/#!4YMm3AZT!ukinpUF2HqoWRnLCCEpGKL7k2Rguw7ONDLv0Oq3ZFxU) | [MEGA](https://mega.nz/#!wU0FlSYJ!G2PUJbdoShqwkXTJXZxSyj1EjHSjSgT0DIcvxX9NkgM) |
-
-
-
-Older versions can be found in forum topics: [Multi-Language Support](https://forums.getpebble.com/discussion/165/multi-language-support/p11) or [Pebble in Russian](https://forums.getpebble.com/discussion/4738/pebble-in-russian-beta1/p85)
