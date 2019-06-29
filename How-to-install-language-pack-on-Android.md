@@ -5,3 +5,5 @@
 5. When asked which program to use for this file, choose «Pebble Time» (or «Pebble» if you have classic Pebble).
 6. Watch installation progress.
 7. Done!
+
+In case the Pebble app is not available from the Google Play Store you can download the latest working mirror from [ApkMirror here](https://www.apkmirror.com/apk/pebble-technology-corp/pebble/).
